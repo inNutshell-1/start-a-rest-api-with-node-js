@@ -4,5 +4,18 @@
   "createdAt": "2026-12-17T09:00:37.096Z",
   "filename": "7ca24904-6c8f-4e28-aecc-bfa5a2af5e95.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "8a9012e0-08e5-480c-b0dc-b2382f49e5a9",
+      "role": "user",
+      "content": "Commit all staged changes with exactly this commit message, unchanged:\n\nOpens youtube",
+      "status": "pending",
+      "model": "gemini-3.1-pro-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T09:05:45.962Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
